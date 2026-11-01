@@ -68,4 +68,5 @@ export const MATCHES = [
   { date: '2026-10-04', sGoals: 4, sAssists: 1, rGoals: 3, rAssists: 0, voided: false, note: '' },
   { date: '2026-10-12', sGoals: 6, sAssists: 1, rGoals: 4, rAssists: 1, voided: false, note: '' },
   { date: '2026-10-18', sGoals: 1, sAssists: 1, rGoals: 3, rAssists: 5, voided: false, note: '' },
+  { date: '2026-11-01', sGoals: 2, sAssists: 2, rGoals: 3, rAssists: 4, voided: false, note: '' },
 ];
