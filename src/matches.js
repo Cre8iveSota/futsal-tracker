@@ -72,4 +72,5 @@ export const MATCHES = [
 
   // Season 5 (2026-12-01 〜 2027-03-31、進行中)
   { date: '2026-12-13', sGoals: 2, sAssists: 3, rGoals: 1, rAssists: 0, voided: false, note: '' },
+  { date: '2026-12-26', sGoals: 4, sAssists: 0, rGoals: 6, rAssists: 6, voided: false, note: '' },
 ];
